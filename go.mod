@@ -14,11 +14,11 @@ require (
 	github.com/go-webauthn/webauthn v0.18.2
 	github.com/openbasalt/samba-conductor-ad v0.0.0-20261124215808-d1314c7fe42f
 	github.com/openbasalt/samba-conductor-files v0.0.0-20261009012130-1ff33f4cb0c6
-	github.com/openbasalt/samba-conductor-idp v0.1.3-0.20261116192442-635bd54391ed
-	github.com/openbasalt/samba-conductor-provisioner v0.1.1
-	github.com/openbasalt/samba-conductor-sync v0.2.1
+	github.com/openbasalt/samba-conductor-idp v0.2.0
+	github.com/openbasalt/samba-conductor-provisioner v0.1.2
+	github.com/openbasalt/samba-conductor-sync v0.3.0
 	golang.org/x/term v0.48.0
-	modernc.org/sqlite v1.62.0
+	modernc.org/sqlite v1.63.0
 	rsc.io/qr v0.2.0
 )
 
