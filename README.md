@@ -6,11 +6,12 @@ Samba Conductor v2. Design: [docs/design.md](docs/design.md) and the
 family's [architecture.md](https://github.com/openbasalt/samba-conductor-docs/blob/main/architecture.md). The other
 repositories: [samba-conductor-docs](https://github.com/openbasalt/samba-conductor-docs).
 
-Container images: `docker.io/openbasalt/samba-conductor` and `samba-conductor-dc` (the DC, in preview), tags `0.2.0` and `latest`, also on `ghcr.io/openbasalt` with the same digests, see [containers.md](https://github.com/openbasalt/samba-conductor-docs/blob/main/containers.md).
+Container images: `docker.io/openbasalt/samba-conductor` and `samba-conductor-dc` (the DC, in preview), tags `0.3.1` and `latest` (the containers release; conductor 0.3.1 inside), also on `ghcr.io/openbasalt` with the same digests, see [containers.md](https://github.com/openbasalt/samba-conductor-docs/blob/main/containers.md).
 
-Status: 0.3.0 released on 2026-11-24 (signed tag `v0.3.0`, packages
-`0.3.0-1` in the APT `stable` suite and in basalt-tools), built with Go
-1.27.4; the container images above still carry 0.2.0. 0.3.0 adds a
+Status: 0.3.1 released (signed tag `v0.3.1`, packages `0.3.1-1` in the
+APT `stable` suite and in basalt-tools), a security update of 0.3.0 built
+with Go 1.27.5 (standard library fixes) and age 1.4.0; the container
+images above carry it. No configuration change from 0.3.0. 0.3.0 adds a
 container filter to the Users, Groups and Computers lists, the PTR record
 of a new address, editable DKIM and other underscore records in the AD
 zones, multi-line TXT data and a user Attributes tab with an opt-in
