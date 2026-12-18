@@ -58,6 +58,8 @@ func newBackupEnv(t *testing.T, conductorUID, backupUID int) *backupEnv {
 		}
 		return p
 	}
+	// The helper accepts X25519 recipients only (see loadRecipients).
+	//lint:ignore SA1019 X25519 recipients are the current backup format; the post-quantum move is an open decision
 	id, _ := age.GenerateX25519Identity()
 	confDir := filepath.Join(dir, "etc")
 	_ = os.Mkdir(confDir, 0o755)
