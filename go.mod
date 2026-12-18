@@ -1,13 +1,13 @@
 module github.com/openbasalt/samba-conductor
 
-go 1.27.4
+go 1.27.5
 
 // Sibling modules of the Samba Conductor family are pinned by commit
 // (pseudo-versions until they are tagged). A go.work in the family
 // directory overrides the pins for local development (CONTRIBUTING.md).
 
 require (
-	filippo.io/age v1.3.2
+	filippo.io/age v1.4.0
 	github.com/BurntSushi/toml v1.6.0
 	github.com/fxamacker/cbor/v2 v2.10.0
 	github.com/go-ldap/ldap/v3 v3.4.15

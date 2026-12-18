@@ -243,6 +243,12 @@ func loadRecipients(path string) ([]age.Recipient, []string, error) {
 		if !recipientLineRE.MatchString(line) {
 			return nil, nil, errors.New("recipients file: only age X25519 recipients (age1…) are supported")
 		}
+		// The recipients file holds X25519 recipients only, and archives already
+		// written to them must stay decryptable. age 1.4 deprecates X25519 for not
+		// being post-quantum; moving backups to hybrid (ML-KEM) recipients is an
+		// open product decision (key type, file format, re-encryption of existing
+		// archives), so this exception stays until that decision is made.
+		//lint:ignore SA1019 X25519 recipients are the current backup format; the post-quantum move is an open decision
 		r, err := age.ParseX25519Recipient(line)
 		if err != nil {
 			return nil, nil, fmt.Errorf("recipients file: %w", err)
